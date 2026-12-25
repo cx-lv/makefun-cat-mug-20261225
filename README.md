@@ -8,3 +8,4 @@ A square visual-comedy picture of an innocent cat beside the fallen mug; `main.p
 ![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/cx-lv/makefun-cat-mug-20261225/reward.svg)
 
 Bounty: https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
+[View this bounty on make.fun](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
